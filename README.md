@@ -29,6 +29,7 @@ I'm actively working on incorporating **AI into operational workflows** (analysi
 - 📋 **[SpecSmith Agent](https://www.danifernandezs.com/specsmith-agent/)** — Spec-writing companion agent for the Agent Loops orchestrator — [repo](https://github.com/danifernandezs/specsmith-agent)
 - 🏠 **[opencode-selfhost](https://www.danifernandezs.com/opencode-selfhost/)** — Self-hosted OpenCode server in Docker behind Caddy with automatic HTTPS — [repo](https://github.com/danifernandezs/opencode-selfhost)
 - 💡 **[keep·awake](https://keepawake.dev/)** — Free single-page tool that keeps your computer awake (Wake Lock + silent audio), zero dependencies — [repo](https://github.com/danifernandezs/keep-awake)
+- 🗂️ **[OpenShift 5 Ledger](https://github.com/danifernandezs/openshift-5-ledger)** — Public append-only ledger of OpenShift 5 releases: Red Hat signing keys and signatures, image digests and upgrade graph, with provenance for every record — [ledger](https://github.com/danifernandezs/openshift-5-ledger) · [observer](https://github.com/danifernandezs/openshift-5-ledger-observer)
 
 ### Stack
 `OpenShift` · `Kubernetes` · `GitOps / Argo CD` · `Ansible` · `CI/CD` · `Hybrid Cloud` · `AI`
